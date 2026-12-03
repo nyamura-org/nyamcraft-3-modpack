@@ -973,6 +973,10 @@ file = "kubejs/server_scripts/recipes/stove/linzer_tart.js"
 hash = "3b1b29e1312aeb1c090b72fc1aa17c7af88d5b05a310d556dd275effef11b47c"
 
 [[files]]
+file = "kubejs/server_scripts/recipes/wilder_nature/blunderbuss.js"
+hash = "00356cd6d306eefef2f26fbaf07e8af9d400de0a8038550ed1f6b002b639d5e9"
+
+[[files]]
 file = "kubejs/server_scripts/tags/beerTags.js"
 hash = "7a33f60f6ecb5a28ff808a2e472aea4e531f072371fcd9a70238dc1e56992b31"
 
